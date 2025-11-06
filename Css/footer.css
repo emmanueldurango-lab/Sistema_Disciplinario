@@ -1,0 +1,68 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.footer-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-logos img {
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.footer-logos img:hover {
+  transform: scale(1.1);
+}
+
+.logo-empresa {
+  height: 70px;
+}
+
+.footer-creadores {
+  margin: 15px 0;
+}
+
+.footer-creadores h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-creadores ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-creadores li {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-derechos p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer-derechos {
+  margin-top: 10px;
+  font-weight: bold;
+  opacity: 0.8;
+}

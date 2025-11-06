@@ -1,0 +1,135 @@
+.chatbot-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+}
+
+.chatbot-header {
+    background-color: #000000;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.chatbot-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    max-height: 300px;
+}
+
+.chatbot-input {
+    display: flex;
+    border-top: 1px solid #ffffff;
+}
+
+.chatbot-input input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.chatbot-input button {
+    background-color: #001516;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom-right-radius: 10px;
+}
+
+.chatbot-input button:hover {
+    background-color: #022224;
+}
+
+.chatbot-message {
+    margin: 5px 0;
+}
+
+.chatbot-message.user {
+    text-align: right;
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: 80%;
+    margin: 5px 0;
+}
+
+.chatbot-message.bot {
+    text-align: left;
+    background-color: rgb(252, 164, 0);
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: 80%;
+    margin: 5px 0;
+}
+
+#chat-toggle {
+background-size: cover; /* Asegura que la imagen cubra todo el área */
+background-position: center; /* Centra la imagen */
+position: fixed;
+bottom: 80px;
+right: 20px;
+width: 100px; /* Tamaño grande para el botón */
+height: 80px;
+border: none;
+background-color: transparent; /* Elimina el color de fondo */
+font-weight: bold;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+transition: all 0.3s ease;
+}
+
+#chat-toggle.chat {
+width: 150px; /* Tamaño grande para el texto "Chat" */
+height: 100px;
+background-image: url(../imagenes/mascota.png); /* Imagen del gato */
+background-size: cover;
+background-position: center;
+}
+
+#chat-toggle.close {
+width: 40px; /* Tamaño pequeño */
+height: 40px;
+background-color: #001516;
+background-size: cover;
+background-position: center;
+font-size: 18px; /* Tamaño de la "X" */
+color: #ffffff;
+border-radius: 50%;
+} 
+
+@media (max-width: 768px) {
+   #chat-toggle.chat{
+    width: 100px;
+    height: 60px;
+   } 
+   #chat-toggle {
+    top: 30px;
+    left: 20px;
+   }
+   .chatbot-container{
+    left: 20px;
+    top: 30px;
+    height: 200px;
+   }
+}

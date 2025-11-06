@@ -1,0 +1,452 @@
+/* === ESTILOS BASE === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #001516;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+/* === ENLACES === */
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+}
+
+/* === CABECERA === */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../imagenes/Fondo de inicio.jpg');
+    padding: 20px 20px;
+    height: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 5px solid black;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo-container { 
+    display: flex; 
+    align-items: center; 
+} 
+
+.logo-img { 
+    width: 200px; 
+    height: auto; 
+    margin-right: 20px; 
+} 
+
+.Titulo-container { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+} 
+
+.logo-nombre { 
+    font-size: 100px; 
+    color: rgb(255, 255, 255); 
+    margin: 0; 
+} 
+
+.Entidad-nombre { 
+    font-size: 30px; 
+    color: rgb(255, 255, 255);
+    margin: 0; 
+}
+
+/* === NAVEGACIÓN === */
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    width: 100%; 
+} 
+
+nav a { 
+    margin-top: 100px; 
+    margin-left: 20px; 
+    margin-right: 20px; 
+} 
+
+nav { 
+    display: flex; 
+    gap: 10px; 
+} 
+
+nav a:hover { 
+    color: white; 
+} 
+
+.nav-link { 
+    display: block; 
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3); 
+    background-color: #000000; 
+    color: white; 
+    padding: 10px; 
+    margin-right: 10px; 
+    text-decoration: none; 
+    border-radius: 30px; 
+    transition: background-color 0.3s ease; 
+    border: 2px solid white; 
+} 
+
+.nav-link:hover { 
+    background-color: rgba(0, 81, 255, 0.2); 
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5); 
+    transform: translateY(-3px); 
+}
+
+/* === BUSCADOR FUNCIONAL === */
+.buscar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.buscar input {
+    position: absolute;
+    right: 60px;
+    width: 0px;
+    height: 45px;
+    padding: 0 20px;
+    font-size: 16px;
+    color: #222;
+    outline: none;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: #fff;
+    transition: all 0.6s ease;
+}
+
+.btn {
+    position: relative;
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    background-color: #000000;
+    color: white;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    text-align: center;
+    border: 2px solid white;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgba(0, 81, 255, 0.5);
+}
+
+/* Expansión de búsqueda */
+.buscar:hover input {
+    width: 240px;
+}
+
+.buscar input:focus {
+    width: 220px;
+}
+
+/* === FOTO PERFIL === */
+header .marco-foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .foto-perfil {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+}
+
+/* === TARJETAS === */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px; 
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+
+.container .card {
+    background-color: #000000;
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 340px;
+    height: 460px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+
+.container .card:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+
+.red-card iframe,
+.red-card blockquote {
+    border-radius: 10px;
+    width: 100%;
+    
+}
+
+.red-card h3 {
+    color: white;
+}
+
+/* 📱 Responsive */
+@media (max-width: 1024px) {
+    .container {
+        justify-content: center;
+    }
+    .container .card {
+        width: 300px;
+        height: 430px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .container .card {
+        width: 90%;
+        height: 450px;
+    }
+}
+
+
+h2 {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+
+/* === BOTÓN IMAGEN === */
+.boton-imagen {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+}
+
+.imagen-boton {
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.boton-imagen:hover .imagen-boton {
+    transform: scale(1.1);
+}
+
+footer {
+    color: #000000;
+}
+
+/* === RESPONSIVE DESIGN === */
+
+/* --- MOBILE --- */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+        overflow-x: hidden;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                          url('../imagenes/Fondo de inicio.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+        background-repeat: no-repeat;
+    }
+
+    .logo-container {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .logo-img {
+        width: 100px;
+        margin: 0 auto 10px;
+    }
+
+    .Titulo-container {
+        text-align: center;
+    }
+
+    .logo-nombre {
+        font-size: 35px;
+        color: white;
+    }
+
+    .Entidad-nombre {
+        font-size: 16px;
+        color: white;
+    }
+
+    /* --- MENÚ VERTICAL --- */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 8px 0;
+    }
+
+    .nav-link {
+        font-size: 16px;
+        width: 80%;
+        text-align: center;
+    }
+
+    /* --- BUSCADOR RESPONSIVE --- */
+    .buscar {
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .buscar input {
+        right: 0;
+        width: 0;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .buscar:hover input {
+        width: 180px;
+    }
+
+    .buscar input:focus {
+        width: 160px;
+    }
+
+    .btn {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+    /* --- FOTO PERFIL --- */
+    header .marco-foto {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;   /* Se mantiene visible al hacer scroll */
+    top: 20px;         /* Distancia desde la parte superior */
+    right: 20px;        /* Distancia desde la izquierda (puedes usar right si la quieres al otro lado) */
+    z-index: 1000;
+}
+
+    /* --- TARJETAS --- */
+    .container .card {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    /* --- FONDO AJUSTADO --- */
+    body::before {
+        background-color: #001516;
+        background-image: none;
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+}
+
+/* --- TABLET --- */
+@media (min-width: 601px) and (max-width: 1024px) {
+    header {
+        padding: 20px;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    .logo-img {
+        width: 150px;
+    }
+
+    .logo-nombre {
+        font-size: 70px;
+    }
+
+    .Entidad-nombre {
+        font-size: 25px;
+    }
+
+    .container .card {
+        width: 45%;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+}
+
+/* --- DESKTOP --- */
+@media (min-width: 1025px) {
+    /* Mantiene exactamente el estilo original */
+}

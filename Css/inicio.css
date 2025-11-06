@@ -1,0 +1,47 @@
+.info {
+    background-color: black;
+    border: 2px solid white;
+    width: 900px;
+    margin: 40px auto; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    border-radius: 10px;
+    padding: 20px; 
+    text-align: center; 
+    flex-direction: column;
+}
+
+/* Estilo del título */
+.info h3 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+}
+
+.info p {
+    color: white;
+    font-size: 20px;
+}
+
+.bautista {
+    width: 300px;
+}
+
+@media (max-width: 768px) {
+    .info {
+        width: 300px;
+    }
+
+    .info h3 {
+        font-size: 15;
+    }
+
+    .info p {
+        font-size: 13px;
+    }
+
+    .bautista {
+        width: 150px;
+    }
+}

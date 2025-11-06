@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html, body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                      url('../imagenes/Fondo de inicio.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Encabezado */
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header h1 {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 10px;
+    animation: fadeIn 1s ease-out;
+}
+
+.header h2 {
+    font-size: 20px;
+    font-weight: 300;
+    color: #ddd;
+    margin-bottom: 40px;
+    letter-spacing: 1.5px;
+    animation: fadeIn 2s ease-out;
+}
+
+.header img {
+    height: 200px;
+    animation: fadeIn 2s ease-out;
+}
+
+/* Cuadro contenedor con bordes y sombra */
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.content-box {
+    text-align: center;
+    background-color: #000000;
+    padding: 50px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 15px 25px rgba(17, 17, 17, 0.445);
+    width: 350px;
+    animation: slideUp 1s ease-out;
+}
+
+/* Estilo de los botones */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+    background-color: #000000;
+    opacity: 0;
+}
+
+#login-btn {
+  opacity: 0;
+  transform: translateX(-200px); /* 👈 arranca fuera */
+}
+#register-btn {
+  opacity: 0;
+  transform: translateX(200px); /* 👈 arranca fuera */
+}
+
+button:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+/* Ambos botones ahora tienen borde blanco */
+#register-btn {
+    border-color: white;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+#register-btn:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+    0% { transform: translateY(50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Estilo general para el formulario */
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.header h1 {
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 768px) {
+    /* Ajustes para tablets y dispositivos medianos */
+    .header h1 {
+        font-size: 36px; /* Reduce el tamaño del título principal */
+    }
+
+    .header h2 {
+        font-size: 16px; /* Reduce el subtítulo */
+    }
+
+    .header img {
+        height: 150px; /* Reduce la altura de la imagen */
+    }
+
+    .content-box {
+        width: 80%; /* Hace el contenedor más flexible */
+        padding: 30px; /* Reduce el padding para ahorrar espacio */
+    }
+
+    button {
+        font-size: 16px; /* Reduce ligeramente el tamaño del texto de los botones */
+        padding: 12px 25px; /* Ajusta el padding para que quepan mejor */
+    }
+}
+
+@media (max-width: 480px) {
+    /* Ajustes para móviles pequeños */
+    .header h1 {
+        font-size: 28px; /* Reduce más el título principal */
+    }
+
+    .header h2 {
+        font-size: 14px; /* Reduce el subtítulo para pantallas pequeñas */
+    }
+
+    .header img {
+        height: 100px; /* Reduce la altura de la imagen para que no ocupe toda la pantalla */
+    }
+
+    .content-box {
+        width: 95%; /* Casi full-width para móviles */
+        padding: 20px; /* Reduce el padding para un diseño compacto */
+    }
+
+    button {
+        font-size: 14px; /* Reduce el tamaño del texto de los botones */
+        padding: 10px 20px; /* Ajusta el padding para que sean más manejables */
+    }
+}
+
+

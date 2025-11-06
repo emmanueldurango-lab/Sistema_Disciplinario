@@ -1,0 +1,153 @@
+label select#tipo {
+    background-color: black;
+}
+
+
+input:focus {
+    border-color: #fff;
+    outline: none;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+#tipo {
+    height: 45px;
+    width: 150px;
+    padding: 5px;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-size: 15px;
+}
+
+#tipo:focus {
+    border-color: #fff;
+    outline: none;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+
+}
+
+.Buscarest {
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    align-items: center;     /* centra vertical */
+    gap: 10px;               /* espacio entre elementos */
+    margin: 20px auto;       /* margen arriba/abajo y centrado automático */
+}
+
+.Buscarest {
+    display: flex;
+    flex-direction: column;   /* apila todo en columna */
+    justify-content: center;
+    align-items: center;
+    gap: 8px;                /* espacio entre cada elemento */
+    margin: 20px auto;
+    text-align: center;
+}
+
+.Buscarest {
+    display: flex;
+    flex-direction: column;   /* texto arriba, contenido abajo */
+    align-items: center;
+    gap: 8px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.Buscarest label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: white;
+    font-size: 20px;
+}
+
+.Buscarest .inputs {
+    display: flex;
+    gap: 10px;               /* espacio entre selector e input */
+    justify-content: center;
+    align-items: center;
+}
+
+.Buscarest select,
+.Buscarest input {
+    padding: 6px 10px;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    width: 180px;
+    background-color: #000;
+    border-radius: 35px;
+    height: 30px;
+}
+
+h3 {
+    color: white;
+    font-size: 50px;
+    text-align: center;
+}
+
+p {
+    color: white;
+    text-align: center;
+    
+}
+
+.info {
+
+    text-align: center;   
+    margin: 0 auto;       
+    width: 500px;          
+    height: 100px;
+}
+
+#resultado {
+    width: 100%;
+    max-width: 600px;   /* controla el ancho de la caja */
+    margin: 20px auto;  /* centra la caja */
+    text-align: center;
+    background: #000;   
+    border-radius: 20px;
+    padding: 15px;
+    border: 2px solid white;
+}
+
+.btnbusqueda {
+    background-color: black;
+    color: white;
+    width: 400px;
+    height: 55px;
+    border-radius: 30px;
+    border: 2px solid white;
+    font-size: 15px;
+    display: block;
+    padding: 10px 15px;
+    margin: 1px auto;   /* centrado horizontal */
+    text-align: center;  /* centra el texto dentro del botón */
+}
+
+.btnbusqueda:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+#resultado h4 {
+    color: white;
+    font-size: 20px;
+    margin-top: 4px;
+}
+
+@media (max-width: 768px){
+    #resultado{
+        width: 80%;
+    }
+
+    #tipo {
+        width: 120px;
+    }
+    .btnbusqueda {
+        width: 290px;
+    }
+}

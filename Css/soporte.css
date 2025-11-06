@@ -1,0 +1,64 @@
+/* Preguntas frecuentes */
+.faq-container {
+  width: 600px;
+  background: #000000;
+  border: 2px solid white;      
+  border-bottom: 2px solid white;
+  border-radius: 20px;          
+  padding: 20px;
+  margin: 40px auto;
+  color: white;
+  text-align: center;           
+}
+
+.faq-container h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.faq {
+  margin: 10px 0;
+}
+
+.faq button {
+  width: 100%;
+  background: #000000;
+  color: white;
+  border: 2px solid white;       
+  border-bottom: 2px solid white;
+  border-radius: 20px;           
+  text-align: center;          
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.faq button:hover {
+  background: #222222;   
+  transform: scale(1.05); 
+}
+
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #000000;
+  border-radius: 0 0 8px 8px;
+  margin-top: 5px;
+  padding: 0 15px;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  border: 2px solid white;
+}
+
+.faq-content.open {
+  max-height: 500px;
+  padding: 15px;
+}
+
+@media (max-width: 768px) {
+  .faq-container {
+    width: 300px;
+  }
+}
+

@@ -1,0 +1,368 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #001516;
+}
+
+/* Contenido principal centrado */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centra títulos */
+    justify-content: center;
+    margin: 30px auto;
+    text-align: center;
+}
+
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../imagenes/Fondo de inicio.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-bottom: 5px solid #000000;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+
+    display: flex;
+    justify-content: center; /* centra el bloque del logo + títulos */
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    position: fixed; /* Cambiado a fixed para asegurar que el fondo esté fijo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #001516;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+/* Estilos para los enlaces */
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+}
+
+
+.logo-container {
+    display: flex;                   
+    align-items: center;            
+}
+
+.logo-img {
+    width: 200px;                   
+    height: auto;                  
+    margin-right: 20px;             
+}
+
+.Titulo-container {
+    display: flex;                  
+    flex-direction: column;         
+    justify-content: center;
+}
+
+.logo-nombre {
+    font-size: 100px;               
+    color: rgb(255, 255, 255);                  
+    margin: 0;                     
+}
+
+.Entidad-nombre {
+    font-size: 30px;               
+    color:rgb(255, 255, 255);                   
+    margin: 0;  
+}                   
+
+h2 {
+  font-size: 50px;
+  color: white;
+  margin-top: 40px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+h4 {
+  margin-top: 0.5px;
+  font-size: 30px;
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+ .hidden {
+    display: none;
+  }
+
+.caja { 
+    position: relative;
+    background-color: #000000; 
+    border-radius: 35px; 
+    border: 2px solid white; 
+    width: 900px; display: flex; 
+    justify-content: space-between; /* divide izquierda y derecha */ 
+    gap: 30px; /* espacio entre columnas */ 
+    padding: 20px; 
+}
+
+/* Columna izquierda con selects */
+.caja .col-izquierda {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* pega a la izquierda */
+    position: relative;
+    
+}
+
+/* Columna derecha con textarea */
+.caja .col-derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Selects: se mantienen tus estilos */
+select#opcion1 {
+    width: 120px;
+    height: 30px;
+    background-color: #000000;
+    color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+}
+
+select#opcion2 {
+    width: 120px;
+    height: 30px;
+    background-color: #000000;
+    color: white;
+    border: 2px solid white;
+    border-radius: 35px;
+}
+
+select#opcion1:hover,
+select#opcion2:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+option {
+  font-size: 10px;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  border: 2px solid white;
+}
+
+/* Textarea para descripción */
+.caja textarea {
+    width: 500px;
+    min-height: 200px;
+    border-radius: 20px;
+    border: 2px solid white;
+    background-color: #000;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    resize: vertical;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    color: white;
+    font-size: 20px;
+}
+
+#contenedor2 label{
+  display: flex;
+  flex-direction: column; /* pone label arriba del select */
+  align-items: flex-start; /* alineados a la izquierda */
+  width: 100%;
+}
+
+#contenedor2 {
+    margin-top: 30px;
+}
+
+
+/* 📱 Responsive: en pantallas pequeñas apila columnas */
+@media (max-width: 768px) {
+    .caja {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .caja .col-izquierda,
+    .caja .col-derecha {
+        width: 100%;
+    }
+}
+
+label, select {
+  display: block;     /* que ocupen toda la línea */
+  margin-bottom: 10px;
+}
+
+/* Botones y títulos */
+.contenedor-firma {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.contenedor-firma#estudiante {
+  margin-top: 30px;
+}
+
+.contenedor-firma h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.contenedor-firma button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 35px;
+  background-color: #000000;
+  border: 2px solid white;
+  color: white;
+  cursor: pointer;
+}
+
+.contenedor-firma button:hover {
+  background-color: rgba(0, 81, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+  transform: translateY(-3px);
+}
+
+/* Ventana flotante (modal) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.486);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #001516;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.cerrar {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+canvas {
+    background-color: white;
+}
+
+.modal-content h3 {
+    color: white;
+}
+
+.modal-content button {
+    background-color: #000;
+    border: 2px solid white;
+    color: white;
+    border-radius: 35px;
+    margin-top: 20px;
+    height: 30px;
+}
+
+.modal-content button:hover {
+  background-color: rgba(0, 81, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+  transform: translateY(-3px);
+}
+
+button#FirmEstudiante {
+  display: flex;
+}
+
+button#FirmEncargado {
+  display: flex;
+}
+
+
+.btn-interaccion {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+.btn-interaccion button {
+  background-color: #000;
+  border: 2px solid white;
+  color: white;
+  border-radius: 35px;
+  height: 50px;
+  font-size: 20px;
+  padding: 0 25px;
+}
+
+.btn-interaccion button:hover {
+  background-color: rgba(0, 81, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 10px 10px;
+    }
+    
+    .logo-img {
+        width: 70px;
+    }
+    
+    .logo-nombre {
+        font-size: 30px;
+    }
+    
+    .Entidad-nombre {
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 40px;
+    }
+
+    .caja {
+      width: 300px;
+    }
+
+    .caja textarea {
+      width: 270px;
+    }
+
+    .caja textarea#descargos {
+      margin-bottom: 100px;
+    }
+
+    h2 {
+      font-size: 15;
+    }
+
+    h4 {
+      font-size: 15px;
+    }
+  }
+

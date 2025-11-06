@@ -1,0 +1,189 @@
+label[for="mesfaltas"]{
+    color: rgb(255, 255, 255);
+    font-size: 20pxS;
+}
+
+.input-group select {
+    color:black;
+    padding: 8px;
+    font-size: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 300px;
+}
+
+.contenedor select{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 30px;
+    
+}
+
+.contenedor select:hover{
+    background-color:rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+.contenedor option {
+    background-color: black;
+}
+
+.contenedor .container {
+    background-color: black;
+}
+
+.contenedor {
+    position: fixed;
+    bottom: 20px; 
+    left: 20px;
+    z-index: 1000; 
+    background-color: black;
+    padding: 15px;
+    width: 150px;
+    height: 80px; 
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+.contenedor label {
+    display: block;       
+  margin-bottom: 8px;   
+  font-weight: bold;
+  color: #ffffff;
+}
+
+h4 {
+  margin-top: 40px;
+  font-size: 50px;
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+.caja2 {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);  /* Define exactamente 3 columnas de 250px cada una */
+    justify-content: center;  
+    margin-top: 20px;
+    margin-bottom: 120px;
+}
+
+.falta_tipo_i {
+    background: #000000;
+    border-radius: 10px;
+    width: 250px;  
+    padding: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid white;
+    margin: 5px;
+}
+
+.falta_tipo_ii {
+    background: #000000;
+    border-radius: 10px;
+    width: 250px;  
+    padding: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid white;
+    margin: 5px;
+}
+
+.falta_tipo_iii {
+    background: #000000;
+    border-radius: 10px;
+    width: 250px;  
+    padding: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid white;
+    margin: 5px;
+}
+
+.falta_tipo_i:hover {
+    border: 2px solid green;
+    box-shadow: 0 10px 30px rgba(0, 128, 0, 0.349);
+}
+
+.falta_tipo_ii:hover {
+    border: 2px solid yellow;
+    box-shadow: 0 10px 30px rgba(255, 255, 0, 0.329);
+}
+
+.falta_tipo_iii:hover {
+    border: 2px solid red;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.288);
+}
+
+
+
+        .tipo {
+            font-weight: bold;
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .descripcion {
+            font-size: 14px;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .fecha {
+            font-size: 12px;
+            color: #c2c1c1;
+            text-align: right;
+        }
+
+        .sin-faltas {
+            text-align: center;
+            color: #ffffff;
+            font-size: 18px;
+            margin-top: 40px;
+            grid-column: 1 / -1;  
+}
+
+@media (max-width: 768px){
+.contenedor {
+        width: 100px;
+        height: 70px;
+        bottom: 100px;
+        /* Agregado para evitar overflow: */
+        margin: 0; /* Centra horizontalmente solo si es necesario, pero como pides no centrar, lo dejo opcional */
+    }
+
+    .contenedor label {
+        font-size: 12px;
+    }
+
+    .contenedor select {
+        width: 100px;
+    }
+
+    /* Caja: Centrada, ancho ajustado para ocupar el 100% y evitar scroll horizontal */
+    .caja2 {
+        width: 100%; /* Cambiado de 100px a 100% para ocupar todo el ancho disponible */
+        display: grid;
+        grid-template-columns: 1fr;  /* Solo una columna */
+        justify-items: center;       /* Centra las tarjetas horizontalmente */
+        gap: 10px;                   /* Espacio entre ellas */
+        margin: 0 auto;              /* Centra el contenedor .caja horizontalmente */
+        padding: 0 10px;             /* Padding lateral para evitar que los elementos toquen los bordes */
+        box-sizing: border-box;      /* Incluye padding en el ancho total */
+        margin-bottom: 20px;
+    }
+             
+    /* Elementos dentro de .caja: Anchos reducidos para caber en pantallas pequeñas y evitar scroll */
+    .sin-faltas {
+        width: 100%; /* Cambiado de 300px a 100% para adaptarse al contenedor */
+        max-width: 300px; /* Máximo ancho para no exceder en pantallas más grandes */
+    }
+
+    .falta_tipo_i, .falta_tipo_ii, .falta_tipo_iii {
+        width: 100%; /* Cambiado de 250px a 100% para adaptarse */
+        max-width: 250px; /* Máximo ancho */
+    }
+}

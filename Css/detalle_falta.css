@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #001516;
+}
+
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../imagenes/Fondo de inicio.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-bottom: 5px solid #000000;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+
+    display: flex;
+    justify-content: center; /* centra el bloque del logo + títulos */
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    position: fixed; /* Cambiado a fixed para asegurar que el fondo esté fijo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #001516;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.logo-container {
+    display: flex;                   
+    align-items: center;            
+}
+
+.logo-img {
+    width: 200px;                   
+    height: auto;                  
+    margin-right: 20px;             
+}
+
+.Titulo-container {
+    display: flex;                  
+    flex-direction: column;         
+    justify-content: center;
+}
+
+.logo-nombre {
+    font-size: 100px;               
+    color: rgb(255, 255, 255);                  
+    margin: 0;                     
+}
+
+.Entidad-nombre {
+    font-size: 30px;               
+    color:rgb(255, 255, 255);                   
+    margin: 0;  
+}
+
+h2 {
+  font-size: 50px;
+  color: white;
+  margin-top: 40px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+.detalle-falta {
+    display: flex;
+    flex-direction: column;  /* <- cambio clave */
+    align-items: flex-start; /* Alinea texto a la izquierda */
+    background-color: #000000;
+    border: 2px solid white;
+    width: 1000px;
+    border-radius: 35px;
+    padding: 20px;
+}
+
+
+.caja {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+.boton {
+    display: flex;
+    justify-content: center;   /* centra horizontalmente */
+    width: 100%;               /* ocupa todo el ancho */
+    margin-top: 20px;          /* separación desde los textos */
+}
+
+.boton button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #000000;
+    border: 2px solid white;
+    border-radius: 35px;
+    color: white;
+}
+
+.boton button:hover {
+    background-color: rgba(0, 81, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+#fecha {
+    margin-bottom: 60px;
+}
+
+#docente {
+   margin-bottom: 60px; 
+}
+
+#falta {
+    margin-bottom: 80px;
+}
+
+.volver {
+  position: fixed;
+  background-color: black;
+  color: white;
+  border-radius: 50px;
+  border: 2px solid white;
+  height: 50px; 
+  width: 150px;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px; 
+  margin-left: 20px;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 10px 10px;
+    }
+    
+    .logo-img {
+        width: 70px;
+    }
+    
+    .logo-nombre {
+        font-size: 30px;
+    }
+    
+    .Entidad-nombre {
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 40px;
+    }
+
+    .detalle-falta {
+        width: 300px;
+    }
+
+    .info {
+        width: 300px;
+    }
+
+    .info p {
+        font-size: 15px;
+    }
+
+    .volver {
+        font-size: 15px;
+        width: 100px;
+        height: 25px;
+        left: -10px;
+        bottom: 10px;
+    }
+    
+}
